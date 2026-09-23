@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hnq0kf.cn/sitemap.xml

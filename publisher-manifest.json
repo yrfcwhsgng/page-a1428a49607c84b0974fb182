@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "296997c73c7ced6feaa895c5",
+  "owner": "yrfcwhsgng",
+  "repo": "page-a1428a49607c84b0974fb182",
+  "title": "newcat",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "a1428a49607c84b0974fb182",
+      "a": "newcat",
+      "b": "机场官网线路发布页",
+      "entity": "newcat",
+      "brand": "newcat",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "2e0a3f4bff5e4bf267d56af18eb116e00826552df74de9f2b12ac8ed8e407e94",
+      "content": {
+        "primary_entity": "newcat",
+        "keyword1": "newcat",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_CLIENTS_INTRO": "Windows、macOS、iOS、Android 与路由器环境可按设备选择订阅客户端，具体兼容版本以客户端文档为准。",
+          "AI_CLIENTS_TITLE": "按设备选择订阅客户端",
+          "AI_CLOSING_TEXT": "按设备与用量选定套餐，导入订阅即可开始使用。",
+          "AI_CLOSING_TITLE": "选择适合的 newcat 套餐",
+          "AI_DESCRIPTION": "，围绕设备数量、月流量与订阅周期规划使用方式。基础版适合三台设备、每月 100GB 的轻度场景；旗舰版提供每月 300GB、五台设备与 IPLC 专线优化；团队版面向二十台设备与 1000GB 用量。年付方案在月付基础上按年结算，可按实际需求对比。",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB，支持 3 台设备；旗舰版每月 300GB，支持 5 台设备；团队版每月 1000GB，支持 20 台设备。按单人、家庭或团队的实际连接数量选择即可。",
+          "AI_FAQ_ANSWER_2": "普通线路节点池适用于网页与基础流媒体；旗舰版含 IPLC 专线，对游戏加速和实时响应更友好，团队版提供 VIP 专属高带宽节点与企业定制路由。",
+          "AI_FAQ_ANSWER_3": "可以。基础版按年付 ¥150/年，旗舰版 ¥350/年，团队版 ¥850/年，相比按月支付更省。订阅周期越长，单月成本越低。",
+          "AI_FAQ_ANSWER_4": "Windows 可用 Clash Verge、v2rayN；macOS 可用 ClashX、Surge；iOS 可用 Shadowrocket、Stash；Android 可用 Clash Meta、v2rayNG；路由器可导入 OpenWrt 订阅。",
+          "AI_FAQ_ANSWER_5": "在客户端中新增订阅，粘贴购买后获得的订阅链接，更新节点列表后选择延迟较低的节点连接。不同客户端菜单名称略有差异，按其文档操作即可。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "newcat 各套餐流量和设备数有什么区别？",
+          "AI_FAQ_QUESTION_2": "普通线路和 IPLC 专线分别适合什么场景？",
+          "AI_FAQ_QUESTION_3": "年付套餐比月付便宜多少？",
+          "AI_FAQ_QUESTION_4": "不同设备该用哪个客户端？",
+          "AI_FAQ_QUESTION_5": "订阅链接怎样导入客户端？",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FEATURES_INTRO": "从套餐选择、设备需求到订阅周期，三步确认使用方案。",
+          "AI_FEATURES_TITLE": "选择套餐前先确认这三点",
+          "AI_FEATURE_TEXT_1": "基础版 100GB、旗舰版 300GB、团队版 1000GB，按每月实际用量选择。",
+          "AI_FEATURE_TEXT_2": "单设备、家庭多设备或团队环境对应 3 台、5 台、20 台设备上限。",
+          "AI_FEATURE_TEXT_3": "年付基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，比月付更省。",
+          "AI_FEATURE_TITLE_1": "按流量选套餐",
+          "AI_FEATURE_TITLE_2": "按设备数选套餐",
+          "AI_FEATURE_TITLE_3": "按周期选付费",
+          "AI_GUIDE_INTRO": "先定用量与设备，再选套餐，最后导入订阅。",
+          "AI_GUIDE_TITLE": "三步开始使用",
+          "AI_HERO_INTRO": "newcat 提供基础版、旗舰版与团队版订阅方案，覆盖不同设备数量和月流量需求。比较流量、设备上限和年付价格，再按客户端文档导入订阅，即可开始使用。",
+          "AI_HERO_SUBTITLE": "多设备订阅，按需选择套餐",
+          "AI_HIGHLIGHT_1": "100GB 至 1000GB 多档月流量",
+          "AI_HIGHLIGHT_2": "3 台至 20 台设备在线支持",
+          "AI_HIGHLIGHT_3": "年付方案，单月成本更低",
+          "AI_PLANS_INTRO": "基础版 ¥15/月、旗舰版 ¥35/月、团队版 ¥85/月，年付分别 ¥150、¥350、¥850，按流量与设备数对比选择。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据每月流量、同时在线设备数和预算，在基础版、旗舰版、团队版中确定一档。",
+          "AI_STEP_TEXT_2": "查看所选套餐的协议、节点池与设备上限，确认自己的客户端能正常导入订阅。",
+          "AI_STEP_TEXT_3": "在客户端新增订阅链接并更新节点，选择延迟合适的节点连接使用。",
+          "AI_STEP_TITLE_1": "确定套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "newcat 多档订阅方案"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "hnq0kf.cn",
+    "host": "hnq0kf.cn"
+  },
+  "file_hashes": {
+    "index.html": "c9b9033cd57d6cce4097537911c9d72890990eec8eeef7e965eb7b6ae15f27ce",
+    "sitemap.xml": "dc5654541554732f04268fc6780b6b656c59168b311c3921c12ea44d9b53efc3",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "2b9d09b8b525f712e6afdbadf7453963cd30d4582593ee514c0fd8d9a601e673",
+    "robots.txt": "71e5d681c80c3d1903147765cd20ddd6847e5b4251b6fca78b64ec0ff93cb00a",
+    "eaaaf53b8ca658ef448906a977677535.txt": "bdf1cb2aa62c5b6d4910f9407fd4ece65949ed6581d5eb4f3a3775a3d54b3e39"
+  },
+  "revision": "4909bf6b9b8cd6ca31ff56965968000bd0d9b430d8794b6c765832ee5fb34acb"
+}
